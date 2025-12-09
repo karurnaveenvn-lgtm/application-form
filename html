@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+}
+body{
+  background-color: aliceblue;
+}
+.main-wrappaer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px;
+}
+.form{
+  background-color: #fff;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0px 1px 3px rgba(0,0,0,0.12);
+  border-radius: 3px;
+}
+.form h3{
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6a64f1;
+  margin-bottom: 10px;
+}
+.form p{
+  font-size: 14px;
+  color: #637381;
+  margin-bottom: 30px;
+}
+.input-flex{
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+.input-flex > div{
+  width: 50%;
+}
+.form-label{
+  display: block;
+  color: #07074d;
+  font-weight: 500;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.form-input{
+  width: 100%;
+  padding: 10px 22px;
+  border-radius: 5px;
+  border: 1px solid #dde3ec;
+  outline: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.5s;
+  resize: none;
+}
+.form-input::placeholder,
+.form-input[type="date"]::-webkit-datetime-edit-text,
+.form-input[type="date"]::-webkit-datetime-edit-day-field,
+.form-input[type="date"]::-webkit-datetime-edit-month-field,
+.form-input[type="date"]::-webkit-datetime-edit-year-field{
+  font-weight: 300;
+  color: rgb(83,99,135,0.5);
+}
+.form-input:focus{
+  border-color: #6a64f1;
+}
+.input-wrap div{
+  display: flex;
+  gap: 20px;
+}
+
+.mb-3{
+  margin-bottom: 15px;
+}
+.form-file-flex{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.form-file{
+  font-size: 14px;
+  color: #536387;
+  
+}
+.form-file::-webkit-file-upload-button{
+  display: none;
+}
+.form-file::before{
+  content: "Upload File";
+  display: inline-block;
+  padding: 3px 12px;
+  background-color: #eeeeee;
+  font-size: 12px;
+  font-weight: 500;
+  margin-right: 10px;
+  border: 0.5px solid #fbfbfb;
+  cursor: pointer;
+}
+.btn{
+  width: 100%;
+  font-size: 16px;
+  padding: 14px 25px;
+  margin-top: 25px;
+  background-color: #6a64f1;
+  color: #fff;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+@media (max-width: 576px){
+  .input-flex{
+    flex-direction: column;
+  }.input-flex  div{
+    width: 100%;
+  }.input-wrap div{
+    flex-direction: column;
+  }
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body{
+  background-color: aliceblue;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page1{
+  background-color: #fff;
+  max-width: 600px;
+  width: 100%;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* image center fix */
+.image{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  left: 35%;
+}
+
+/* title center */
+h1, p{
+  text-align: center;
+}
+
+/* responsive */
+@media (max-width: 576px){
+  .page1{
+    width: 100%;
+  }
+}
+
+</style>
+  </head>
+  <body>
+      <div class="main-wrappaer">
+        <form id="appForm" action="#" class="form" autocomplete="off">
+          <h3>Application Form</h3>
+          <p>Please complete the following application</p>
+          
+          <div class="input-flex">
+            <div>
+              <label for="firstname" class="form-label">First Name</label>
+              <input type="text" id="firstname" placeholder="Your First Name" class="form-input"> 
+            </div>
+            <div>
+              <label for="lastname" class="form-label">Last Name</label>
+              <input type="text" id="lastname" placeholder="Your Last Name" class="form-input"> 
+            </div>
+          </div>
+          
+           
+            <div class="input-flex">
+            <div>
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" placeholder="example@gmail.com" class="form-input"> 
+            </div>
+            <div>
+              <label for="gender" class="form-label">Gender</label>
+              <select id="gender" class="form-input">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Others">Others</option>
+              </select>
+            </div>
+            </div>
+            
+            <div class="input-wrap mb-3">
+              <label for="Phone" class="form-label">Phone</label>
+              <div>
+                <input type="tel" pattern="^[6-9]\d{9}$" title="Enter 10-digit mobile number (starts with 6-9)" placeholder="Phone Number" class="form-input">
+              </div>
+            </div>
+            
+            <div class="mb-3">
+              <label for="position" class="form-label">Applying for Position</label>
+              <input type="text" id="position" class="form-input" placeholder="ex: front end developer">
+            </div>
+            
+            <div class="mb-3">
+              <label for="startdate" class="form-label">When can you start?</label>
+              <input type="date" class="form-input" id="startdate">
+            </div>
+            
+            <div class="mb-3">
+              <label for="address" class="form-label">Address</label>
+              <input type="text" class="form-input mb-3" id="address" placeholder="Street address">
+              <input type="text" class="form-input" placeholder="Street address line 2">
+              
+            </div>
+            
+            <div class="mb-3">
+              <label for="cover" class="form-label">Cover Letter</label>
+              <textarea id="cover" rows="6" class="form-input"></textarea>
+            </div>
+            
+            <div class="form-file-flex">
+              <label for="upload" class="form-label">Upload Resume</label>
+              <input type="file" id="Upload" class="
+              form-file">
+            </div>
+            
+            <button type="button" class="btn" onclick="goTosubmit()">Apply Now</button>
+            
+        </form>
+        
+        <div id="thankyouBox" style="display:none; text-align:center; margin-top:20px;">
+    <img src="https://aryastha.com/wp-content/uploads/2024/12/Thankyou-1.png" width="150">
+    <h1>Thank you!</h1>
+    <p>Your submission has been received.</p>
+  </div>
+      </div>
+<script>
+
+function goTosubmit() {
+
+    let first = document.getElementById("firstname").value.trim();
+    let last = document.getElementById("lastname").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let phone = document.querySelector('input[type="tel"]').value.trim();
+    let position = document.getElementById("position").value.trim();
+    let startdate = document.getElementById("startdate").value.trim();
+    let address = document.getElementById("address").value.trim();
+    let cover = document.getElementById("cover").value.trim();
+    let upload = document.getElementById("Upload").value.trim();
+
+    if (
+        first === "" ||
+        last === "" ||
+        email === "" ||
+        phone === "" ||
+        position === "" ||
+        startdate === "" ||
+        address === "" ||
+        cover === "" ||
+        upload === ""
+    ) {
+        alert("Please fill all fields before submitting!");
+        return;
+    }
+
+    // Hide the form
+    document.getElementById("appForm").style.display = "none";
+
+    // Show thank-you message
+    document.getElementById("thankyouBox").style.display = "block";
+}
+</script>
+  </body>
+</html>
